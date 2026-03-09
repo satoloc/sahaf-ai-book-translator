@@ -2,6 +2,35 @@
 
 Translate full books from English to Turkish using free/open-source libraries.
 
+## Start Here (5 minutes)
+
+1. Create and activate a virtual environment:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+2. Install dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+3. (Optional for GPT backend) create local env file:
+
+```powershell
+copy .env.example .env
+```
+
+4. Run the app:
+
+```powershell
+python .\app.py
+```
+
+5. Open `http://127.0.0.1:7861` and start translating or run `DOCX: QA + Proofread only`.
+
 ## What it supports
 
 - Input: `.pdf` and `.docx`
@@ -192,7 +221,22 @@ CLI also supports a per-run key:
 python .\book_translator.py "C:\path\book.pdf" -o ".\book_tr.docx" --translator gpt --openai-model gpt-5.1 --openai-api-key "sk-..."
 ```
 
+## Smoke Test
+
+Run a quick no-translation smoke test:
+
+```powershell
+python .\scripts\smoke_test.py
+```
+
+Expected output: `Smoke test passed.`
+
 ## Notes
+
+- Legal use notice:
+  - Use this tool only with content you have legal rights to process (public-domain, copyright-expired, licensed, or your own content).
+  - Do not use it to reproduce or distribute copyrighted works without permission from rights holders.
+  - The authors/maintainers provide this software as-is and do not accept responsibility for misuse.
 
 - For scanned image-only PDFs, enable OCR in UI or use `--ocr` in CLI.
 - Translation quality depends on the open model; for novels, expect to do final human editing.

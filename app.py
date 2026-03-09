@@ -428,6 +428,11 @@ with gr.Blocks(title="Book Translator EN->TR") as demo:
     gr.Markdown(
         "Choose upload or book lookup mode, preview source text, then export translated `.docx`."
     )
+    gr.Markdown(
+        "**Legal notice:** Use only with public-domain, licensed, or otherwise authorized texts. "
+        "Do not process/distribute copyrighted books without permission. "
+        "Software is provided as-is; user is responsible for legal compliance."
+    )
     mode_hint = gr.Markdown(
         "Upload mode: provide a PDF/DOCX. PDF runs OCR quality gate and may auto-fallback to archive."
     )
