@@ -1,0 +1,66 @@
+{
+  "source_term_map": [
+    {"source_pattern": "\\bweathercock\\b", "target": "hava fırıldağı"},
+    {"source_pattern": "\\bTown\\s+Councillors?\\b", "target": "belediye meclisi üyesi"},
+    {"source_pattern": "\\bCourt[-\\s]?ball\\b", "target": "saray balosu"},
+    {"source_pattern": "\\bState[-\\s]?ball\\b", "target": "devlet balosu"},
+    {"source_pattern": "\\bCharity\\s+Children\\b", "target": "Hayırsever Çocuklar"},
+    {"source_pattern": "\\bMathematical\\s+Master\\b", "target": "Matematik Öğretmeni"},
+    {"source_pattern": "\\bSANS[-\\s]?SOUCI\\b", "target": "Sans-Souci"},
+    {"source_pattern": "\\bGreat\\s+Hall\\b", "target": "Büyük Salon"}
+  ],
+  "proper_noun_locks": [
+    ["Happy Prince", "Mutlu Prens"],
+    ["Swallow", "Kırlangıç"],
+    ["Reed", "Saz"],
+    ["Nile", "Nil"],
+    ["Egypt", "Mısır"],
+    ["Baalbec", "Baalbek"],
+    ["Memnon", "Memnon"],
+    ["Ghetto", "Getto"],
+    ["Sans Souci", "Sans-Souci"],
+    ["Queen", "Kraliçe"]
+  ],
+  "contextual_fixes": [
+    {
+      "source_contains": "charity children",
+      "target_pattern": "\"O tıpkı bir melek gibi görünüyor, \"Yoksul çocuklar onların parlak kırmızı pelerin ve onların temiz beyaz pinafores katedralden çıktı olarak söyledi\\.",
+      "replacement": "\"Tıpkı bir meleğe benziyor,\" dediler; katedralden yeni çıkmış, parlak kırmızı pelerinli ve bembeyaz önlüklü Hayırsever Çocuklar."
+    },
+    {
+      "source_contains": "how do you know",
+      "target_pattern": "\"Nereden biliyorsun\\?' dedi Matematik Ustası Siz hiç görmediniz\\. \"",
+      "replacement": "\"Nereden biliyorsun?\" diye sordu Matematik Öğretmeni. \"Hiç melek görmedin ki.\""
+    },
+    {
+      "source_contains": "but we have, in our dreams",
+      "target_pattern": "\"Ah! Ama biz Rüyalarımızda,\" diye cevapladı çocuklar; ve Matematiksel",
+      "replacement": "\"Ah, ama biz rüyalarımızda görüyoruz,\" diye karşılık verdi çocuklar; Matematik Öğretmeni ise"
+    },
+    {
+      "source_contains": "this is a ridiculous attachment",
+      "target_pattern": "\"Bu saçma bir bağlılık,\" diye cıvıldadı diğer Kırlangıçlar; \"parası yok ve",
+      "replacement": "\"Bu saçma bir bağlılık,\" diye cıvıldaştı öteki kırlangıçlar; \"ne parası var ne de"
+    },
+    {
+      "source_contains": "where shall i put up",
+      "target_pattern": "\"Nereye koyacağım\\?'",
+      "replacement": "\"Geceyi nerede geçireceğim?\""
+    },
+    {
+      "source_contains": "i have a golden bedroom",
+      "target_pattern": "\"Altın bir yatak odam var,\"",
+      "replacement": "\"Altın bir yatak odam var,\""
+    },
+    {
+      "source_contains": "why are you weeping then",
+      "target_pattern": "\"O zaman neden ağlıyorsun\\?' diye sordu Kırlangıç; \"beni oldukça sırılsıklam ettin\\. \"",
+      "replacement": "\"Öyleyse neden ağlıyorsun?\" diye sordu Kırlangıç. \"Beni sırılsıklam ettin.\""
+    },
+    {
+      "source_contains": "swallow, swallow, little swallow",
+      "target_pattern": "\"Kırlangıç, Kırlangıç, küçük Kırlangıç,\"",
+      "replacement": "\"Kırlangıç, Kırlangıç, küçük Kırlangıç,\""
+    }
+  ]
+}

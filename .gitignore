@@ -1,0 +1,24 @@
+__pycache__/
+.venv/
+venv/
+.env
+*.pyc
+
+# Generated translation artifacts
+*_tr.docx
+*_quality_report.txt
+*_runtime_glossary_en_tr.txt
+*_mt_guidance.txt
+qa_*.docx
+happy_prince_tr_*.docx
+happy_prince_tr_*_quality_report.txt
+The_Selfish_Giant*_tr.docx
+The_Happy_Prince*_tr.docx
+Happy_Prince_Completed_TR.docx
+
+# Local source/output document dumps
+trusted_sources/
+*.docx
+
+# Cursor / local metadata
+.cursor/

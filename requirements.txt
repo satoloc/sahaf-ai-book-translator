@@ -1,0 +1,12 @@
+argostranslate
+python-docx
+pypdf
+gradio
+tqdm
+pytesseract
+pdf2image
+Pillow
+wordninja
+transformers
+sentencepiece
+openai
